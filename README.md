@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Irais 👋
 
 I'm a Mexican neuroscientist moving into computational biology and data analysis.
